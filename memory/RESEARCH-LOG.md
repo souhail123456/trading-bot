@@ -2734,3 +2734,30 @@ HOLD
 ### Account
 - Equity: $94545.76
 - Cash: $94545.76
+
+## 2026-12-02 — Pre-market Research
+
+### Account
+- Equity: $94,545.76
+- Cash: $94,545.76
+- Buying power: $378,183.04
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: WTI $87.75 (+1.55%) / Brent $93.34 (-1.53%)
+- S&P 500 futures: S&P 500 up +0.81% (7,404.2), Nasdaq up +1.31% (24,800.05)
+- VIX: 19.87 (+3.17%)
+- Today's catalysts: Nvidia/Huang's Congress testimony, watching recent strong December start momentum.
+- Earnings before open: None major for core tech/momentum leaders.
+- Economic calendar: Standard mid-week data flow; primary focus on congressional testimony and tech sector momentum.
+- Sector momentum: Technology (+2.28%), Industrials (+1.84%), Communications (+1.49%), Energy (+1.40%) leading. Healthcare (-1.37%) lagging.
+
+### Trade Ideas
+1. XLK — Strong tech sector momentum (+2.28% yesterday), filtering pullback entries above SMA-200. Entry $165.50, stop $153.90 (-7%), target $182.00, R:R 1.4:1 (Hold for better R:R or wait for pullback).
+
+### Risk Factors
+- VIX creeping near 20 indicates underlying market nervousness despite green futures.
+- Account currently 100% cash; maintaining strict patience under anti-churn and minimum trend strength gates.
+
+### Decision
+HOLD
