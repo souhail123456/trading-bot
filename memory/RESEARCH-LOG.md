@@ -2761,3 +2761,30 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-03 — Pre-market Research
+
+### Account
+- Equity: $94,306.81
+- Cash: $70,161.04
+- Buying power: $348,252.32
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: WTI $85.28 (-1.97%), Brent $90.94 (-4.61%)
+- S&P 500 futures: S&P 7401.26 (-0.04%), Nasdaq 24689.01 (-0.45%), Dow 51257.32 (+0.63%)
+- VIX: 21.85 (+18.88%)
+- Today's catalysts: Nvidia CEO Senate hearing, tech encryption fears, Dow futures dropping on Salesforce/Bitcoin dip.
+- Earnings before open: None major.
+- Economic calendar: Mid-week data flow; hawk/dove Fed validation watch.
+- Sector momentum: Healthcare (+1.69%), Utilities (+1.39%), Staples (+1.27%) leading; Tech (-0.89%), Communications (-0.29%) lagging.
+
+### Trade Ideas
+1. HOLD current SPY position (33 shares at $738.93 avg, stop at $710.55). No new trades initiated given elevated VIX (+18.8%) and tech pullback.
+
+### Risk Factors
+- VIX spiking above 21 indicates expanding market volatility.
+- Technology sector underperforming (-0.89%) alongside regulatory/senate hearing headwinds.
+
+### Decision
+HOLD
