@@ -2788,3 +2788,30 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-04 — Pre-market Research
+
+### Account
+- Equity: $94,235.86
+- Cash: $70,161.04
+- Buying power: $348,053.66
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: WTI $83.19 (-1.39%) / Brent $91.66 (-1.38%)
+- S&P 500 futures: S&P 500 7307.55 (-1.33%)
+- VIX: 20.43 (+10.67%)
+- Today's catalysts: OpenAI revenue concerns pressure tech, NVIDIA hit by OpenAI miss & Washington scrutiny, Nasdaq down 2.18%.
+- Earnings before open: None major.
+- Economic calendar: Standard end-of-week data flow.
+- Sector momentum: Healthcare (+1.27%), Real Estate (+0.73%), Consumer Staples (+0.70%) leading; Technology (-3.14%), Industrials (-0.80%) lagging.
+
+### Trade Ideas
+1. HOLD SPY — Current long position (33 shares at $738.93 avg, market $729.58, stop at $710.55). Broad tech sell-off putting pressure on the index; existing GTC stop-loss active.
+
+### Risk Factors
+- Technology sector sharp contraction (-3.14%) dragging down the broader market amid OpenAI and regulatory headwinds.
+- VIX remaining elevated above 20, signaling heightened volatility.
+
+### Decision
+HOLD
