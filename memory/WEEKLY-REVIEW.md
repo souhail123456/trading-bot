@@ -932,3 +932,47 @@ None this week
 | Bot vs S&P | -5.60% |
 | Trades | 0 (W:0 / L:0 / open:0) |
 | Win rate | N
+
+## Week ending 2026-12-05
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $94545.76 |
+| Ending portfolio | $94187.68 |
+| Week return | -$358.08 (-0.38%) |
+| S&P 500 week | -0.65% |
+| Bot vs S&P | +0.27% |
+| Trades | 0 (W:0 / L:0 / open:1) |
+| Win rate | N/A |
+| Best trade | N/A |
+| Worst trade | N/A |
+| Profit factor | N/A |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+None this week
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| SPY | $738.93 | $728.08 | -$358.07 (-1.47%) | $710.55 |
+
+### What Worked
+- Deployed capital into SPY earlier in the week in accordance with market allocation rules while keeping cash reserves protected.
+- Outperformed the broader S&P 500 index slightly amidst a tech-led market pullback.
+
+### What Didn't Work
+- Broad technology sector contraction and elevated VIX created headwinds for index performance.
+- Unrealized drawdown on the newly established SPY long position.
+
+### Key Lessons
+- Maintaining strict risk parameters via GTC stop-losses is crucial during periods of rising market volatility.
+- Patient capital deployment helps mitigate sudden sector-specific shocks.
+
+### Adjustments for Next Week
+- Monitor current SPY position against the active stop-loss level ($710.55).
+- Re-evaluate buy-side gates for new opportunities if market volatility subsides.
+
+### Overall Grade: B
