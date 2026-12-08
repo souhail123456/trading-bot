@@ -2815,3 +2815,30 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-08 — Pre-market Research
+
+### Account
+- Equity: $94,024.18
+- Cash: $94,024.18
+- Buying power: $376,096.72
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: WTI $81.16 (-2.39%), Brent $89.34 (-2.50%)
+- S&P 500 futures: S&P 500 at 7222.54 (-1.02%)
+- VIX: 23.26 (+7.34%)
+- Today's catalysts: Nasdaq nearing bearish signals, tech megacap weakness (Tesla, Nvidia, Anthropic, CrowdStrike leading losers), escalating volatility.
+- Earnings before open: None major.
+- Economic calendar: Light pre-market data.
+- Sector momentum: Communications (+1.74%) leading; Technology (-2.23%), Industrials (-2.19%), Consumer Disc. (-2.18%) lagging significantly.
+
+### Trade Ideas
+1. HOLD — No new actionable entries due to elevated VIX (>23) and broad tech/growth liquidation; cash sits at 100% following prior position liquidation, awaiting stabilization.
+
+### Risk Factors
+- Broad-based market drawdown led by severe technology and growth sector contraction.
+- Elevated VIX (>23) signaling unstable market conditions and potential for sudden downside expansion.
+
+### Decision
+HOLD
