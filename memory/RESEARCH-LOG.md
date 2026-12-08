@@ -2842,3 +2842,30 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-09 — Pre-market Research
+
+### Account
+- Equity: $94,024.18
+- Cash: $94,024.18
+- Buying power: $376,094.68
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: $82.28 / $90.72
+- S&P 500 futures: 7257.08 (+0.48%)
+- VIX: 21.83 (-6.15%)
+- Today's catalysts: Tech shares rebound ahead of Nvidia quarterly filing deadline; cybersecurity strength.
+- Earnings before open: None major
+- Economic calendar: Light
+- Sector momentum: Communications (+1.69%) and Technology (+1.48%) leading bounce; Utilities (-1.00%) and Materials (-1.14%) lagging.
+
+### Trade Ideas
+1. HOLD — Cash position is currently 100% following prior liquidation; although VIX is retreating toward 21.8 and tech is rebounding, awaiting cleaner confirmation of trend resumption before deploying capital.
+
+### Risk Factors
+- VIX remains elevated near 21.8, indicating continued market fragility despite the pre-market tech bounce.
+- Strict adherence to rule 14/15 requires confirmed 20-day positive momentum and distance above SMA-200 before new entries.
+
+### Decision
+HOLD
