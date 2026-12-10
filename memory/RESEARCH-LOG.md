@@ -2869,3 +2869,30 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-10 — Pre-market Research
+
+### Account
+- Equity: $94,023.67
+- Cash: $94,023.67
+- Buying power: $376,094.68
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: WTI $81.97 (-0.39%), Brent $87.80 (-3.25%)
+- S&P 500 futures: S&P 500 at 7258.07 (+0.01%), Nasdaq +0.16%
+- VIX: 20.73 (-5.04%)
+- Today's catalysts: Fed signals additional 2027 rate increases; Treasury yields falling; VIX declining towards 20.
+- Earnings before open: None major
+- Economic calendar: Light
+- Sector momentum: Communications (+1.69%) and Technology (+1.48%) leading bounce; Utilities (-1.00%) and Materials (-1.14%) lagging.
+
+### Trade Ideas
+1. HOLD — Cash position is 100%. While Tech and Communications are showing short-term strength, VIX remains elevated above 20 and broader index breadth lacks strong trend confirmation. Awaiting clearer momentum alignment before deployment.
+
+### Risk Factors
+- VIX remains elevated near 20.7, signaling underlying market volatility.
+- Treasury yield fluctuations and lingering rate concerns from the Fed require strict adherence to trend filters.
+
+### Decision
+HOLD
