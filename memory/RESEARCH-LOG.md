@@ -2896,3 +2896,30 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-11 — Pre-market Research
+
+### Account
+- Equity: $94,023.67
+- Cash: $94,023.67
+- Buying power: $376,094.68
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: $79.95 (-2.39%) / $88.21 (-2.18%)
+- S&P 500 futures: -2.91% (7046.57)
+- VIX: 26.23 (+26.53%)
+- Today's catalysts: Broad market selloff, tech rout led by Nvidia, rising rate hike bets, Trump criticizes Fed rate policy
+- Earnings before open: None major
+- Economic calendar: Light
+- Sector momentum: Severe broad-based bloodbath across all sectors (Technology -4.15%, Materials -3.92%, Industrials -3.63%); zero defensive or offensive leadership holding positive momentum.
+
+### Trade Ideas
+1. HOLD — Extreme market selloff, VIX spiking 26.5% to 26.23, and all major indices down >3% with negative 20-day momentum across sectors. Zero setups meeting the strict trend and positive momentum filters. Cash preservation is paramount.
+
+### Risk Factors
+- VIX spike to 26.23 indicates high systemic volatility and market stress.
+- Broad-based index breakdown invalidates all long momentum entries.
+
+### Decision
+HOLD
