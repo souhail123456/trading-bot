@@ -2923,3 +2923,30 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-12 — Pre-market Research
+
+### Account
+- Equity: $94,023.67
+- Cash: $94,023.67
+- Buying power: $376,094.68
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: $76.95 / $82.74
+- S&P 500 futures: 7066.17 (+0.28%)
+- VIX: 23.25 (-11.36%)
+- Today's catalysts: Weekend market closure; monitoring post-bounce stability after crude oil multi-month lows and extreme energy selloffs.
+- Earnings before open: None (Saturday)
+- Economic calendar: None (Weekend)
+- Sector momentum: Communications (+1.32%) and Technology (+1.21%) showing relative recovery strength, while Energy (-4.81%) and Utilities (-2.50%) lag heavily.
+
+### Trade Ideas
+1. HOLD — Today is Saturday, December 12, 2026. Markets are closed. Maintaining 100% cash posture while awaiting Monday's open for high-conviction momentum setups meeting strict trend filters.
+
+### Risk Factors
+- Weekend gap risk; inability to execute trades until Monday market open.
+- Elevated VIX (23.25) indicates underlying market nervousness despite Friday's relief bounce.
+
+### Decision
+HOLD
