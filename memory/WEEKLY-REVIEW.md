@@ -976,3 +976,43 @@ None this week
 - Re-evaluate buy-side gates for new opportunities if market volatility subsides.
 
 ### Overall Grade: B
+
+## Week ending 2026-12-12
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $94187.68 |
+| Ending portfolio | $94023.67 |
+| Week return | -$164.01 (-0.17%) |
+| S&P 500 week | -2.17% |
+| Bot vs S&P | +2.00% |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | N/A |
+| Worst trade | N/A |
+| Profit factor | N/A |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+None this week
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+
+### What Worked
+- Maintained a strict 100% cash posture during a volatile week marked by a -2.17% S&P 500 decline.
+- Successfully avoided forced entries, preserving capital and outperforming the broader index.
+
+### What Didn't Work
+- Market conditions failed to satisfy strict buy-side filters and positive 20-day momentum criteria, resulting in zero deployment opportunities.
+
+### Key Lessons
+- Cash is an active position; capital preservation during systemic market pullbacks protects the portfolio from unnecessary drawdowns.
+
+### Adjustments for Next Week
+- Continue scanning for high-conviction momentum setups that clear all trend and sector strength filters.
+
+### Overall Grade: B
