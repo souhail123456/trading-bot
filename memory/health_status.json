@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T11:50:12.465508+08:00",
+  "checked_at": "2026-12-14T18:17:09.936297+08:00",
   "repo": "trading-bot",
   "services": {
     "alpaca": {
@@ -8,19 +8,19 @@
     },
     "groq": {
       "status": "ok",
-      "latency_ms": 125
+      "latency_ms": 85
     },
     "gemini": {
       "status": "ok",
-      "latency_ms": 80
+      "latency_ms": 71
     },
     "cerebras": {
       "status": "ok",
-      "latency_ms": 74
+      "latency_ms": 39
     },
     "telegram": {
       "status": "ok",
-      "latency_ms": 333
+      "latency_ms": 262
     }
   }
 }
