@@ -2950,3 +2950,30 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-15 — Pre-market Research
+
+### Account
+- Equity: $94,023.67
+- Cash: $94,023.67
+- Buying power: $376,094.68
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: WTI $77.87 (+0.45%) / Brent $84.98 (+0.24%)
+- S&P 500 futures: S&P 500 -1.15% to 6984.58; Nasdaq -1.18%; Dow -1.01%
+- VIX: 24.61 (+5.85%)
+- Today's catalysts: PPI data release; Oracle (ORCL) earnings follow-through sentiment; tariff and congressional control macro chatter.
+- Earnings before open: None major (ORCL reported post-close yesterday)
+- Economic calendar: Producer Price Index (PPI)
+- Sector momentum: Defensive/lagging green (Utilities +0.81%, Consumer Disc. +0.14%), while Technology (-1.85%) and Communications (-1.92%) lead the overnight/prior session selloff.
+
+### Trade Ideas
+1. HOLD — Market volatility is elevated (VIX at 24.61) with indices pulling back sharply. No individual stock currently meets all strict entry filters (price >= 3% above SMA-200 and positive 20-day momentum) amidst the broad tech/market retracement. Maintaining 100% cash.
+
+### Risk Factors
+- Elevated VIX and broad market tech weakness increase gap-down risk for growth momentum names.
+- Upcoming PPI data could spark intraday volatility.
+
+### Decision
+HOLD
