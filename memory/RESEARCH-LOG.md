@@ -2977,3 +2977,30 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-16 — Pre-market Research
+
+### Account
+- Equity: $94,023.67
+- Cash: $94,023.67
+- Buying power: $376,094.68
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: WTI $76.57 (+0.64%) / Brent $82.43 (-0.89%)
+- S&P 500 futures: S&P 500 down -1.30% to 6893.46
+- VIX: 25.40 (+3.21%)
+- Today's catalysts: Fed rate hike fears, AI/tech sector headwinds, PPI data ahead
+- Earnings before open: None major
+- Economic calendar: Producer Price Index (PPI)
+- Sector momentum: Defensive names green (Utilities +0.81%), while Tech (-1.85%) and Communications (-1.92%) lead the sell-off.
+
+### Trade Ideas
+1. HOLD — Elevated VIX (25.40) and broad tech retracement mean no names currently meet the strict trend strength filter (price >= 3% above SMA-200 and positive 20-day momentum). Remaining 100% in cash.
+
+### Risk Factors
+- High volatility and rate hike anxiety creating broad-market downward pressure.
+- Technology sector weakness increasing false breakout risks.
+
+### Decision
+HOLD
