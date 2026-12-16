@@ -3004,3 +3004,30 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-16 — Pre-market Research
+
+### Account
+- Equity: $94,023.67
+- Cash: $94,023.67
+- Buying power: $376,094.68
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: WTI $78.72 (+3.47%) / Brent $84.94 (+2.13%)
+- S&P 500 futures: S&P 500 6981.69 (+1.28%)
+- VIX: 23.45 (-7.68%)
+- Today's catalysts: Tech/Semiconductor rebound, S&P 500 gains shrinking reality check
+- Earnings before open: None major
+- Economic calendar: Light
+- Sector momentum: Technology (+3.11%), Communications (+0.76%), Industrials (+0.69%) lead sector recovery.
+
+### Trade Ideas
+1. HOLD — Despite the tech bounce and semiconductor surge (+5% gauge jump), volatility remains elevated (VIX 23.45) and strict minimum trend filters (price >= 3% above SMA-200 and positive 20-day momentum) keep us fully in cash to preserve capital.
+
+### Risk Factors
+- VIX still elevated above 23.
+- S&P 500 annual gains compressed, signaling potential choppy year-end conditions.
+
+### Decision
+HOLD
