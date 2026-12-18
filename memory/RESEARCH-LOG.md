@@ -3033,3 +3033,30 @@ HOLD
 HOLD
 
 ## 2026-1
+
+## 2026-12-18 — Pre-market Research
+
+### Account
+- Equity: $94,023.67
+- Cash: $94,023.67
+- Buying power: $376,094.68
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: WTI $81.04 (-0.58%) / Brent $87.91 (-1.95%)
+- S&P 500 futures: S&P 500 7301.8 (+1.46%)
+- VIX: 18.19 (-10.75%)
+- Today's catalysts: Broad market rebound, chip stocks rally, heavy institutional year-end risk-on sentiment
+- Earnings before open: None major
+- Economic calendar: Light
+- Sector momentum: Consumer Discretionary (+2.41%), Communications (+2.39%), Energy (+2.28%), and Financials (+1.80%) leading.
+
+### Trade Ideas
+1. HOLD — Despite the strong market rebound and VIX dropping to 18.19, no individual stock currently displays the strict technical setup required (price >= 3% above SMA-200 with clear positive 20-day momentum and clean risk-reward parameters). Preserving capital in cash.
+
+### Risk Factors
+- Holiday-thinned liquidity conditions into year-end.
+- Potential late-session volatility spikes despite morning strength.
+
+### Decision
+HOLD
