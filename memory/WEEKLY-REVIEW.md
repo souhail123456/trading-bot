@@ -1016,3 +1016,43 @@ None this week
 - Continue scanning for high-conviction momentum setups that clear all trend and sector strength filters.
 
 ### Overall Grade: B
+
+## Week ending 2026-12-19
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $94023.67 |
+| Ending portfolio | $94023.67 |
+| Week return | +$0.00 (+0.00%) |
+| S&P 500 week | +4.53% |
+| Bot vs S&P | -4.53% |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | N/A |
+| Worst trade | N/A |
+| Profit factor | N/A |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+None this week
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+
+### What Worked
+- Maintained a disciplined 100% cash posture, protecting capital amidst holiday-thinned liquidity and choppy year-end conditions.
+- Adhered strictly to buy-side filters and positive momentum criteria.
+
+### What Didn't Work
+- Market rally (+4.53% S&P 500) failed to present individual setups meeting our strict trend strength requirements (price >= 3% above SMA-200 with clean momentum).
+
+### Key Lessons
+- Staying on the sidelines during broad market bounces that lack selective individual leadership prevents chasing low-conviction entries.
+
+### Adjustments for Next Week
+- Maintain strict adherence to technical entry filters while monitoring early January sector rotation and institutional positioning.
+
+### Overall Grade: B
