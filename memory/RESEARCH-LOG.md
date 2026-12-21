@@ -3060,3 +3060,17 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-21 — Pre-market Research
+
+### Account
+- Equity: $94,023.67
+- Cash: $94,023.67
+- Buying power: $376,094.68
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: $81.53 (+0.34%) / $88.53 (-1.66%)
+- S&P 500 futures: 7338.35 (+0.51%)
+- VIX: 17.03 (-2.07%)
+- Today's catalysts: Santa Claus rally momentum, holiday-thinned liquidity, chipmakers leading tech recovery
