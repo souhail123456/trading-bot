@@ -1,26 +1,26 @@
 {
-  "checked_at": "2026-12-14T18:17:09.936297+08:00",
+  "checked_at": "2026-12-21T09:37:58.032303+08:00",
   "repo": "trading-bot",
   "services": {
     "alpaca": {
       "status": "ok",
-      "latency_ms": 25
+      "latency_ms": 54
     },
     "groq": {
       "status": "ok",
-      "latency_ms": 85
+      "latency_ms": 146
     },
     "gemini": {
       "status": "ok",
-      "latency_ms": 71
+      "latency_ms": 76
     },
     "cerebras": {
       "status": "ok",
-      "latency_ms": 39
+      "latency_ms": 101
     },
     "telegram": {
       "status": "ok",
-      "latency_ms": 262
+      "latency_ms": 392
     }
   }
 }
