@@ -3074,3 +3074,31 @@ HOLD
 - S&P 500 futures: 7338.35 (+0.51%)
 - VIX: 17.03 (-2.07%)
 - Today's catalysts: Santa Claus rally momentum, holiday-thinned liquidity, chipmakers leading tech recovery
+
+## 2026-12-22 — Pre-market Research
+
+### Account
+- Equity: $94,023.67
+- Cash: $94,023.67
+- Buying power: $376,094.68
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: $84.35 (+2.94%) / $91.19 (+0.64%)
+- S&P 500 futures: 7292.68 (-0.77%)
+- VIX: 17.89 (+5.24%)
+- Today's catalysts: AI export restriction bill derailing tech rally, consumer confidence plunges in largest monthly drop since 2020
+- Earnings before open: None major
+- Economic calendar: Consumer Confidence report
+- Sector momentum: Energy (+1.40%), Staples (+0.69%) leading; Technology (-2.89%) sharply lower on chip export curbs
+
+### Trade Ideas
+1. HOLD — Tech selloff driven by export restriction legislation creates sector instability; consumer confidence plunge increases macro uncertainty. No clean setups meeting strict trend strength (>3% above SMA-200 and positive 20-day momentum).
+
+### Risk Factors
+- Geopolitical/legislative chip export restrictions triggering broader tech liquidation.
+- Holiday-thinned liquidity amplifying downside volatility.
+- Macro consumer weakness hitting spending-sensitive sectors.
+
+### Decision
+HOLD
