@@ -3102,3 +3102,30 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-24 — Pre-market Research
+
+### Account
+- Equity: $94,023.67
+- Cash: $94,023.67
+- Buying power: $376,094.68
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: $81.33 / $88.63
+- S&P 500 futures: 7348.57 (-0.01%)
+- VIX: 16.26 (-4.35%)
+- Today's catalysts: Holiday-shortened session (Christmas Eve), low volume expected
+- Earnings before open: None
+- Economic calendar: None major
+- Sector momentum: Energy (+1.79%), Real Estate (+1.42%), Consumer Staples (+1.38%) leading; Technology (-1.88%) lagging on lingering export curbs
+
+### Trade Ideas
+1. HOLD — Holiday-thinned liquidity and a lack of clean momentum setups meeting the 3% above SMA-200 and positive 20-day ROC criteria warrant preserving cash.
+
+### Risk Factors
+- Holiday liquidity dry-up causing erratic price action or flash moves.
+- Lingering tech sector weakness dragging down broader indices.
+
+### Decision
+HOLD
