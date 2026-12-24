@@ -3129,3 +3129,30 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-24 — Pre-market Research
+
+### Account
+- Equity: $94,289.05
+- Cash: $66,916.45
+- Buying power: $344,309.08
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: $81.16 / $88.33
+- S&P 500 futures: 7430.11 (+0.70%)
+- VIX: 14.94 (-4.72%)
+- Today's catalysts: Christmas Eve holiday-shortened session, thin liquidity, Santa Claus rally optimism
+- Earnings before open: None
+- Economic calendar: None major
+- Sector momentum: Communications (+1.08%), Real Estate (+1.06%), Financials (+0.93%) leading
+
+### Trade Ideas
+1. HOLD — Holiday-thinned liquidity and low volume on Christmas Eve preclude high-conviction entries; maintaining existing SPY long position under protective stop.
+
+### Risk Factors
+- Holiday liquidity drought leading to erratic intraday volatility.
+- Existing SPY position approaching target threshold with no fresh deployment warranted today.
+
+### Decision
+HOLD
