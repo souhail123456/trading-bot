@@ -3156,3 +3156,30 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-25 — Pre-market Research
+
+### Account
+- Equity: $94,304.96
+- Cash: $66,916.45
+- Buying power: $344,353.63
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: $80.93 / $90.80
+- S&P 500 futures: 7430.93 (+0.71%)
+- VIX: 14.82 (-5.48%)
+- Today's catalysts: Christmas Day market closure (holiday session), low-volume seasonal drift, Santa Claus rally window
+- Earnings before open: None
+- Economic calendar: None (markets closed)
+- Sector momentum: Communications (+1.21%), Real Estate (+1.19%), Financials (+1.04%) leading
+
+### Trade Ideas
+1. HOLD — Markets are closed for Christmas Day. Maintaining existing SPY long position (37 shares @ $732.63) protected by GTC stop at $707.46.
+
+### Risk Factors
+- Holiday market closure; zero liquidity or execution capability today.
+- Ongoing macro event risks over the long holiday weekend.
+
+### Decision
+HOLD
