@@ -1056,3 +1056,44 @@ None this week
 - Maintain strict adherence to technical entry filters while monitoring early January sector rotation and institutional positioning.
 
 ### Overall Grade: B
+
+## Week ending 2026-12-26
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $94023.67 |
+| Ending portfolio | $94304.96 |
+| Week return | +$281.29 (+0.30%) |
+| S&P 500 week | +1.78% |
+| Bot vs S&P | -1.48% |
+| Trades | 0 (W:0 / L:0 / open:1) |
+| Win rate | N/A |
+| Best trade | N/A |
+| Worst trade | N/A |
+| Profit factor | N/A |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+None this week
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+| SPY | $732.63 | $740.23 | +$281.30 (+1.04%) | $707.46 |
+
+### What Worked
+- Held existing SPY long position under protective stop, capturing the holiday-driven upward drift.
+- Exercised discipline by avoiding new trades during thin holiday liquidity.
+
+### What Didn't Work
+- Underperformed the broader S&P 500 weekly rally due to a single-position portfolio constraint and holiday caution.
+
+### Key Lessons
+- Maintaining existing core exposure during low-volume holiday periods preserves capital while allowing participation in the Santa Claus rally.
+
+### Adjustments for Next Week
+- Prepare for the return of full institutional volume and evaluate fresh momentum setups as year-end positioning concludes.
+
+### Overall Grade: B
