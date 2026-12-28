@@ -3183,3 +3183,31 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-28 — Pre-market Research
+
+### Account
+- Equity: $94,257.60
+- Cash: $66,916.45
+- Buying power: $344,221.02
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: $80.22 / $88.20
+- S&P 500 futures: 7418.97 (-0.16%)
+- VIX: 15.49 (+4.52%)
+- Today's catalysts: US indices slip as Big Tech wobbles on new chip controls and Cuba strike headlines
+- Earnings before open: None
+- Economic calendar: Light post-holiday calendar
+- Sector momentum: Energy (+0.35%), Staples (+0.31%), Materials (+0.28%) leading; Communications (-0.87%), Cons Disc (-0.42%) lagging
+
+### Trade Ideas
+1. HOLD — Existing SPY long position (37 shares @ $732.63) remains well-supported by active GTC stop at $707.46. No new setups meet strict momentum/trend gates given global headlines and slight market pullback.
+
+### Risk Factors
+- Geopolitical shockwaves from Cuba strike impacting global risk appetite.
+- Big Tech weakness dragging down major indices following chip control updates.
+- Elevated VIX (+4.52%) signaling increased short-term volatility.
+
+### Decision
+HOLD
