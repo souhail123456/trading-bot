@@ -3217,3 +3217,31 @@ HOLD
 ### Account
 - Equity: $94,108.12
 - Cash: $66,916.4
+
+## 2026-12-30 — Pre-market Research
+
+### Account
+- Equity: $93,913.87
+- Cash: $66,916.45
+- Buying power: $343,258.58
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: Unavailable / Closed
+- S&P 500 futures: 7327.51 (-0.89%)
+- VIX: 16.71 (+7.46%)
+- Today's catalysts: Fed minutes release, Santa Claus rally window testing resistance, year-end portfolio positioning
+- Earnings before open: None
+- Economic calendar: Light post-holiday schedule; Fed minutes focus
+- Sector momentum: Healthcare (-0.39%), Energy (-0.71%), Technology (-0.72%) holding up relatively best; Materials (-1.30%), Communications (-1.37%) lagging
+
+### Trade Ideas
+1. HOLD — Existing SPY long (37 shares @ $732.63) protected by GTC stop at $707.46. Market showing mild weakness (-0.89%) and elevated VIX (16.71) with no high-conviction breakout setups meeting strict entry gates today.
+
+### Risk Factors
+- Broader market pullback testing S&P 500 support amidst rising VIX.
+- Fed minutes potentially introducing unexpected hawkish tilt.
+- Impending year-end volatility and thin holiday liquidity.
+
+### Decision
+HOLD
