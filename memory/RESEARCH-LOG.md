@@ -3245,3 +3245,30 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2026-12-31 — Pre-market Research
+
+### Account
+- Equity: $93,908.49
+- Cash: $93,908.49
+- Buying power: $375,633.96
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: Unavailable (Year-end close)
+- S&P 500 futures: 7231.8 (-1.36%)
+- VIX: 19.24 (+14.39%)
+- Today's catalysts: Final trading day of 2026, year-end portfolio rebalancing, thin holiday liquidity
+- Earnings before open: None
+- Economic calendar: Light post-holiday schedule
+- Sector momentum: Energy (-0.04%) and Materials (-0.54%) relative outperformance; Industrials (-1.87%) and Technology (-1.79%) lagging significantly
+
+### Trade Ideas
+1. HOLD — 100% cash allocation. Market selling off sharply on the final trading day of 2026 with the S&P 500 down -1.36% and VIX spiking +14.39 to 19.24. No high-conviction long setups meeting trend and momentum filters.
+
+### Risk Factors
+- Year-end volatility, aggressive risk-off momentum, and widening market sell-off into the close of 2026.
+- Elevated VIX indicating heightened short-term hedging and downside pressure.
+
+### Decision
+HOLD
