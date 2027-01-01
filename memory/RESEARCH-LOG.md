@@ -3272,3 +3272,31 @@ HOLD
 
 ### Decision
 HOLD
+
+## 2027-01-04 — Pre-market Research
+
+### Account
+- Equity: $93,908.49
+- Cash: $93,908.49
+- Buying power: $375,633.96
+- Daytrade count: 0
+
+### Market Context
+- WTI / Brent: Unavailable / Closed
+- S&P 500 futures: S&P 500 down -0.90% to 7265.61
+- VIX: 17.69 (+5.17%)
+- Today's catalysts: First trading session of 2027, post-holiday re-entry, new year portfolio allocations
+- Earnings before open: None
+- Economic calendar: Light post-holiday schedule; ISM Manufacturing later this week
+- Sector momentum: Energy (+0.11%) showing relative strength; Technology (-1.37%) and Industrials (-1.49%) lagging on risk-off momentum
+
+### Trade Ideas
+1. HOLD — Market is opening weak following late-December selling pressure. VIX elevated at 17.69, S&P 500 futures down -0.90%, and 10Y Yield climbing to 5.2%. No individual equities meet the required 20-day positive momentum and trend filters (>3% above SMA-200) amidst current broad market weakness.
+
+### Risk Factors
+- Continued year-end risk-off momentum carrying into early January.
+- Rising 10Y Treasury yield (5.2%) creating headwinds for equity valuations, particularly tech.
+- Low conviction setup across leading sectors.
+
+### Decision
+HOLD
