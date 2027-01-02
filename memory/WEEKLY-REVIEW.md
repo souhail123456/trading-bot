@@ -1097,3 +1097,43 @@ None this week
 - Prepare for the return of full institutional volume and evaluate fresh momentum setups as year-end positioning concludes.
 
 ### Overall Grade: B
+
+## Week ending 2027-01-02
+
+### Stats
+| Metric | Value |
+|--------|-------|
+| Starting portfolio | $94304.96 |
+| Ending portfolio | $93908.49 |
+| Week return | -$396.47 (-0.42%) |
+| S&P 500 week | -2.22% |
+| Bot vs S&P | +1.80% |
+| Trades | 0 (W:0 / L:0 / open:0) |
+| Win rate | N/A |
+| Best trade | N/A |
+| Worst trade | N/A |
+| Profit factor | N/A |
+
+### Closed Trades
+| Ticker | Entry | Exit | P&L | Notes |
+|--------|-------|------|-----|-------|
+None this week
+
+### Open Positions at Week End
+| Ticker | Entry | Close | Unrealized | Stop |
+|--------|-------|-------|------------|------|
+
+### What Worked
+- Exercised discipline by staying 100% in cash and avoiding forced entries during weak year-end momentum and holiday-shortened liquidity.
+- Outperformed the S&P 500 weekly decline of -2.22% by sitting entirely in cash.
+
+### What Didn't Work
+- Zero market participation left the portfolio vulnerable to missing any sharp year-end rallies, though none materialized.
+
+### Key Lessons
+- Preserving capital during high-volatility, low-conviction holiday weeks is an effective defensive strategy.
+
+### Adjustments for Next Week
+- Monitor early January institutional re-allocations and scan for individual equities meeting strict 20-day momentum and trend filters (>3% above SMA-200).
+
+### Overall Grade: B
